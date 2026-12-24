@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Account &amp; Data Deletion — Inside Doc</title>
+  <meta name="description" content="How to delete your Inside Doc documents, Google Drive appDataFolder backup, and local device data (com.insidedoc.app)." />
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --border: #e2e8f0;
+      --text: #0f172a;
+      --muted: #334155;
+      --subtle: #64748b;
+      --accent: #4f46e5;
+      --accent-soft: #eef2ff;
+      --accent-border: #c7d2fe;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+    }
+    .wrap {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 28px 20px 64px;
+    }
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      align-items: center;
+      margin-bottom: 20px;
+      font-size: 0.9rem;
+    }
+    nav a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 600;
+    }
+    nav a:hover { text-decoration: underline; }
+    article {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 32px 28px;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 1.85rem;
+      letter-spacing: -0.02em;
+    }
+    .meta {
+      margin: 0 0 24px;
+      font-size: 0.88rem;
+      color: var(--subtle);
+      padding-bottom: 18px;
+      border-bottom: 1px solid var(--border);
+    }
+    h2 {
+      margin: 26px 0 10px;
+      font-size: 1.16rem;
+      color: var(--text);
+    }
+    p {
+      margin: 0 0 12px;
+      color: var(--muted);
+      font-size: 0.96rem;
+    }
+    ol, ul {
+      margin: 0 0 14px;
+      padding-left: 22px;
+      color: var(--muted);
+      font-size: 0.96rem;
+    }
+    li { margin-bottom: 8px; }
+    .callout {
+      background: var(--accent-soft);
+      border: 1px solid var(--accent-border);
+      border-radius: 14px;
+      padding: 16px 18px;
+      margin: 18px 0;
+    }
+    .callout p { margin: 0; color: var(--text); font-size: 0.94rem; }
+    code {
+      background: #f1f5f9;
+      padding: 2px 6px;
+      border-radius: 6px;
+      font-size: 0.88em;
+      color: #1e293b;
+    }
+    a.link {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 600;
+    }
+    a.link:hover { text-decoration: underline; }
+    footer {
+      margin-top: 24px;
+      text-align: center;
+      font-size: 0.83rem;
+      color: var(--subtle);
+    }
+    @media (max-width: 600px) {
+      article { padding: 24px 18px; }
+      h1 { font-size: 1.55rem; }
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <nav aria-label="Legal navigation">
+      <a href="./index.html">&larr; Inside Doc Legal Hub</a>
+      <a href="./privacy-policy.html">Privacy Policy</a>
+      <a href="./terms.html">Terms of Service</a>
+    </nav>
+
+    <article>
+      <h1>Account &amp; Data Deletion</h1>
+      <p class="meta">
+        <strong>App:</strong> Inside Doc (<code>com.insidedoc.app</code>) &middot;
+        <strong>Developer:</strong> AKS Labs &middot;
+        <strong>Updated:</strong> December 2026
+      </p>
+
+      <div class="callout">
+        <p>
+          <strong>No Developer Servers to Wait On:</strong> Inside Doc does not store your documents, scans, or reminders on any third-party or developer-owned servers. All data lives exclusively on your Android device and, if you enabled Google Sign-In, inside your own private Google Drive <code>appDataFolder</code>. You can permanently erase your data immediately using the steps below.
+        </p>
+      </div>
+
+      <h2>1. Delete Individual Documents, Recycle Bin Items, or Reminders In-App</h2>
+      <ol>
+        <li><strong>Documents:</strong> Open Inside Doc, go to the <strong>Vault</strong> tab, open a document (or long-press to multi-select), and choose <strong>Move to Trash</strong>.</li>
+        <li><strong>Permanent Removal from Recycle Bin:</strong> Open <strong>Profile &amp; Settings &rarr; Recycle Bin</strong>, then tap <strong>Delete Permanently</strong> on individual items or tap <strong>Empty Recycle Bin</strong>. When signed in with Google, permanent deletions sync immediately to your hidden Google Drive backup.</li>
+        <li><strong>Reminders:</strong> Open the <strong>Reminders</strong> tab, delete an individual reminder (or long-press to select multiple reminders and tap <strong>Delete</strong>). Deleted reminders are cancelled natively on your device and permanently tombstoned so they will not return during sync.</li>
+      </ol>
+
+      <h2>2. Permanently Delete Inside Doc's Hidden Google Drive Cloud Backup</h2>
+      <p>
+        If you previously signed in with Google and want to permanently wipe all cloud backup data stored in your Google Drive hidden <code>appDataFolder</code>:
+      </p>
+      <ol>
+        <li>Open <a class="link" href="https://drive.google.com" target="_blank" rel="noopener noreferrer">Google Drive</a> on the web and sign in to your Google Account.</li>
+        <li>Click the <strong>Settings</strong> gear icon (top right) and select <strong>Settings</strong>.</li>
+        <li>In the left sidebar, select <strong>Manage apps</strong>.</li>
+        <li>Find <strong>Inside Doc</strong> in the list and click <strong>Options</strong>.</li>
+        <li>Select <strong>Delete hidden app data</strong> (and optionally <strong>Disconnect from Drive</strong>) to permanently erase all Inside Doc cloud backups.</li>
+        <li><em>Optional:</em> To revoke Inside Doc's Google Sign-In access completely, visit <a class="link" href="https://myaccount.google.com/permissions" target="_blank" rel="noopener noreferrer">Google Account Third-Party Access</a>, select <strong>Inside Doc</strong>, and choose <strong>Delete all connections you have with Inside Doc</strong>.</li>
+      </ol>
+
+      <h2>3. Delete All Local Device Data</h2>
+      <p>
+        To permanently erase all locally stored documents, thumbnails, reminders, preferences, and App Lock hashes from your Android device:
+      </p>
+      <ul>
+        <li><strong>Option A (Clear App Storage):</strong> Open Android <strong>Settings &rarr; Apps &rarr; Inside Doc &rarr; Storage &amp; cache &rarr; Clear storage / Clear data</strong>.</li>
+        <li><strong>Option B (Uninstall):</strong> Uninstall the <strong>Inside Doc</strong> app from your Android device. Android automatically deletes the app's private local storage directory upon uninstallation.</li>
+      </ul>
+
+      <h2>4. Need Assistance?</h2>
+      <p>
+        If you need help deleting your local or Google Drive app data, or have any questions about data retention, contact <strong>AKS Labs</strong> at
+        <a class="link" href="mailto:docera.support@gmail.com">docera.support@gmail.com</a>.
+        Because we do not hold copies of your vault on developer servers, we respond to support requests to guide you through device or Google Drive removal.
+      </p>
+    </article>
+
+    <footer>
+      &copy; 2026 AKS Labs &middot; Inside Doc (com.insidedoc.app) &middot;
+      <a class="link" href="./privacy-policy.html">Privacy Policy</a> &middot;
+      <a class="link" href="./terms.html">Terms of Service</a>
+    </footer>
+  </main>
+</body>
+</html>

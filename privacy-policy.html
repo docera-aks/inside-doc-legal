@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Inside Doc</title>
+  <meta name="description" content="Privacy Policy for Inside Doc Document Vault (com.insidedoc.app), including on-device processing and Google Drive appDataFolder Limited Use disclosure." />
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --border: #e2e8f0;
+      --text: #0f172a;
+      --muted: #334155;
+      --subtle: #64748b;
+      --accent: #4f46e5;
+      --accent-soft: #eef2ff;
+      --accent-border: #c7d2fe;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+    }
+    .wrap {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 28px 20px 64px;
+    }
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      align-items: center;
+      margin-bottom: 20px;
+      font-size: 0.9rem;
+    }
+    nav a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 600;
+    }
+    nav a:hover { text-decoration: underline; }
+    article {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 32px 28px;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 1.85rem;
+      letter-spacing: -0.02em;
+    }
+    .meta {
+      margin: 0 0 24px;
+      font-size: 0.88rem;
+      color: var(--subtle);
+      padding-bottom: 18px;
+      border-bottom: 1px solid var(--border);
+    }
+    h2 {
+      margin: 28px 0 10px;
+      font-size: 1.18rem;
+      color: var(--text);
+      letter-spacing: -0.01em;
+    }
+    p {
+      margin: 0 0 12px;
+      color: var(--muted);
+      font-size: 0.96rem;
+    }
+    ul {
+      margin: 0 0 14px;
+      padding-left: 20px;
+      color: var(--muted);
+      font-size: 0.96rem;
+    }
+    li { margin-bottom: 8px; }
+    .callout {
+      background: var(--accent-soft);
+      border: 1px solid var(--accent-border);
+      border-radius: 14px;
+      padding: 16px 18px;
+      margin: 18px 0;
+    }
+    .callout strong { color: var(--text); }
+    .callout p { margin: 0; color: var(--text); font-size: 0.94rem; }
+    code {
+      background: #f1f5f9;
+      padding: 2px 6px;
+      border-radius: 6px;
+      font-size: 0.88em;
+      color: #1e293b;
+      word-break: break-all;
+    }
+    a.link {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 600;
+    }
+    a.link:hover { text-decoration: underline; }
+    footer {
+      margin-top: 24px;
+      text-align: center;
+      font-size: 0.83rem;
+      color: var(--subtle);
+    }
+    @media (max-width: 600px) {
+      article { padding: 24px 18px; }
+      h1 { font-size: 1.55rem; }
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <nav aria-label="Legal navigation">
+      <a href="./index.html">&larr; Inside Doc Legal Hub</a>
+      <a href="./terms.html">Terms of Service</a>
+      <a href="./data-deletion.html">Account &amp; Data Deletion</a>
+    </nav>
+
+    <article>
+      <h1>Privacy Policy</h1>
+      <p class="meta">
+        <strong>App:</strong> Inside Doc (<code>com.insidedoc.app</code>) &middot;
+        <strong>Developer:</strong> AKS Labs &middot;
+        <strong>Effective Date:</strong> December 2026
+      </p>
+
+      <p>
+        Inside Doc is an offline-first document scanner, organizer, and personal vault built by
+        <strong>AKS Labs</strong>. Your privacy is fundamental to Inside Doc's architecture:
+        your documents remain under your direct control.
+      </p>
+
+      <div class="callout">
+        <p>
+          <strong>Zero Third-Party Document Servers:</strong> Inside Doc operates with <strong>zero third-party backend servers</strong> for your documents, scans, categories, or reminders. We do not collect, host, inspect, sell, or share your files on developer-operated cloud servers.
+        </p>
+      </div>
+
+      <h2>1. Data Stored on Your Device</h2>
+      <p>
+        By default, all data you create or import into Inside Doc is stored locally on your Android device in private app storage:
+      </p>
+      <ul>
+        <li>Scanned and uploaded documents (PDFs, images, and metadata such as titles, categories, expiry dates, and notes).</li>
+        <li>Custom folders, Recycle Bin items, and scheduled reminders.</li>
+        <li>App preferences and App Lock configuration.</li>
+      </ul>
+      <p>
+        You may use Inside Doc in <strong>Offline Guest Mode</strong> without signing into any account. In Guest Mode, all data remains strictly on your device.
+      </p>
+
+      <h2>2. Optional Google Sign-In &amp; Google Drive Sync</h2>
+      <p>
+        If you choose to sign in with Google to enable cloud backup and cross-device synchronization, Inside Doc uses Google Sign-In and requests only the restricted Google Drive hidden application folder scope:
+      </p>
+      <ul>
+        <li><strong>Requested Scope:</strong> <code>https://www.googleapis.com/auth/drive.appdata</code></li>
+        <li><strong>Profile Information:</strong> Your Google display name, email address, and profile avatar URL are used only to identify your signed-in account inside the app and bind backups to your account.</li>
+        <li><strong>Private Hidden App Folder Only:</strong> The <code>appDataFolder</code> scope is used strictly to back up and sync your own Inside Doc documents, categories, Recycle Bin state, and reminders (including deletion tombstones so deleted items stay deleted) directly between your device and your own private hidden Google Drive app folder.</li>
+        <li><strong>No Access to Other Drive Files:</strong> Inside Doc cannot read, list, edit, share, or access any other files, photos, or folders in your Google Drive.</li>
+      </ul>
+
+      <h2>3. Google API Services User Data Policy (Limited Use)</h2>
+      <div class="callout">
+        <p>
+          <strong>Limited Use Disclosure:</strong> Inside Doc's use and transfer to any other app of information received from Google APIs will adhere to the
+          <a class="link" href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener noreferrer">Google API Services User Data Policy</a>,
+          including the Limited Use requirements.
+        </p>
+      </div>
+      <ul>
+        <li>Google Drive data is accessed only to provide user-facing backup, restore, and synchronization features requested by you.</li>
+        <li>We do not transfer Google user data to third parties, data brokers, or advertising networks.</li>
+        <li>We do not use Google user data for serving advertisements, profiling, or training generalized AI/ML models.</li>
+        <li>No human at AKS Labs can read your Google Drive <code>appDataFolder</code> contents.</li>
+      </ul>
+
+      <h2>4. Strictly On-Device Processing (Scanning, OCR &amp; App Lock)</h2>
+      <ul>
+        <li><strong>Document Scanning:</strong> Camera scanning, perspective correction, and enhancement use the on-device Google ML Kit Document Scanner. Captured document images are processed locally on your device.</li>
+        <li><strong>On-Device OCR:</strong> Searchable text extraction uses on-device Google ML Kit Text Recognition. Your document text is never transmitted to an external OCR server.</li>
+        <li><strong>App Lock &amp; Biometrics:</strong> Your 6-digit PIN, 3&times;3 Pattern, and optional Android Biometric lock (Fingerprint / Face / Device Credential) operate strictly on your device. PIN and Pattern credentials are stored locally as salted cryptographic hashes and <strong>never leave your phone</strong>, nor are they uploaded to Google Drive.</li>
+      </ul>
+
+      <h2>5. Android Permissions Used</h2>
+      <ul>
+        <li><strong>Camera:</strong> Used solely when you initiate document scanning.</li>
+        <li><strong>Photos / Document Picker:</strong> Uses Android's system picker only when you select images or PDFs to import, or export a local backup.</li>
+        <li><strong>Notifications &amp; Alarms:</strong> Used to display scheduled reminder notifications, expiry alerts, and user-requested reminder alarms.</li>
+        <li><strong>Biometrics:</strong> Used optionally to unlock Inside Doc or verify recovery via Android's native BiometricPrompt API.</li>
+      </ul>
+
+      <h2>6. Data Retention, Recycle Bin &amp; User Control</h2>
+      <p>
+        You maintain full control over your data at all times:
+      </p>
+      <ul>
+        <li><strong>30-Day Recycle Bin:</strong> Trashed documents are held in the Recycle Bin for 30 days so you can restore mistakes, after which they are automatically removed. You may also permanently delete any item or empty the Recycle Bin immediately.</li>
+        <li><strong>Deleting Local &amp; Cloud Data:</strong> You can delete individual items in-app, remove Inside Doc's hidden Google Drive app folder from Google Drive settings, or erase all local data by clearing app storage or uninstalling Inside Doc. Full instructions are available on our <a class="link" href="./data-deletion.html">Account &amp; Data Deletion</a> page.</li>
+      </ul>
+
+      <h2>7. Advertising, Analytics &amp; Tracking</h2>
+      <p>
+        Inside Doc contains <strong>no third-party advertising SDKs</strong>, no ad tracking, and no behavioral analytics trackers. We never sell or monetize your personal data or documents.
+      </p>
+
+      <h2>8. Children's Privacy</h2>
+      <p>
+        Inside Doc is a general-audience productivity utility and is not directed to children under 13 years of age (or the applicable age of digital consent in your jurisdiction). Because Inside Doc operates without developer-hosted document servers, we do not knowingly collect personal information from children.
+      </p>
+
+      <h2>9. Changes to This Policy</h2>
+      <p>
+        We may update this Privacy Policy from time to time to reflect app improvements or legal requirements. Updates will be posted on this page with a revised effective date and reflected inside the Inside Doc app.
+      </p>
+
+      <h2>10. Contact Us</h2>
+      <p>
+        If you have questions about this Privacy Policy or your data rights, please contact
+        <strong>AKS Labs</strong> at
+        <a class="link" href="mailto:docera.support@gmail.com">docera.support@gmail.com</a>.
+      </p>
+    </article>
+
+    <footer>
+      &copy; 2026 AKS Labs &middot; Inside Doc (com.insidedoc.app) &middot;
+      <a class="link" href="./terms.html">Terms</a> &middot;
+      <a class="link" href="./data-deletion.html">Data Deletion</a>
+    </footer>
+  </main>
+</body>
+</html>
